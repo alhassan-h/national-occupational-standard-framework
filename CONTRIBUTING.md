@@ -68,9 +68,11 @@ These NOS have already been converted to JSON. Pick a trade **not** listed here 
 | Animal Husbandry (Livestock Farming) | ✅ | ✅ | ✅ | | |
 | Autobody Works | ✅ | ✅ | ✅ | | |
 | Automobile Mechanics | ✅ | ✅ | ✅ | | |
+| Baking and Confectioneries | ✅ | ✅ | ✅ | | |
 | Blacksmithing | ✅ | ✅ | ✅ | | |
 | Carpentry and Joinery | ✅ | ✅ | ✅ | | |
 | Cereal Crop Production | ✅ | ✅ | | | |
+| Child Care Development | | ✅ | | | |
 | Construction Equipment | ✅ | ✅ | | | |
 | Cosmetology and Beauty Therapy | ✅ | ✅ | ✅ | | |
 | Electrical Installation Maintenance and Repairs | ✅ | ✅ | ✅ | | |
@@ -81,6 +83,7 @@ These NOS have already been converted to JSON. Pick a trade **not** listed here 
 | Floor Covering Installation | ✅ | ✅ | ✅ | | |
 | Food and Beverage Service | ✅ | ✅ | ✅ | | |
 | Furniture Making and Upholstery | ✅ | ✅ | ✅ | | |
+| ICT Artificial Intelligence | | | | ✅ | |
 | ICT Back-End Web Development | | | ✅ | | |
 | ICT Cinematography | | | ✅ | | |
 | ICT Cloud Security Engineer | | | | | ✅ |
@@ -120,6 +123,7 @@ These NOS have already been converted to JSON. Pick a trade **not** listed here 
 | Mobile Phone Repairs and Maintenance | ✅ | ✅ | | | |
 | Network Cabling, Installation and Maintenance | | ✅ | | | |
 | Painting and Decoration | ✅ | ✅ | ✅ | | |
+| Pastries and Confectionery | ✅ | ✅ | ✅ | ✅ | |
 | Plumbing | ✅ | ✅ | ✅ | | |
 | Refrigeration and Air Conditioning | ✅ | ✅ | ✅ | | |
 | Rice Processing | ✅ | ✅ | ✅ | ✅ | |
@@ -176,7 +180,9 @@ The validator checks for:
 - **Numbering gaps** — missing LOs or PCs in a sequence.
 - **Duplicates** — repeated unit codes, LO numbers, or PC codes.
 - **Empty descriptions** — trade names, unit titles, LOs, or PCs that may have been missed.
+- **Empty learning outcomes** — a unit whose `learning_outcomes` array is empty.
 - **Empty performance criteria** — a learning outcome with a `performance_criteria` array that contains no entries.
+- **Description artifacts** — PDF table content (e.g., `Credit Value`, `Learning Hours`, `Ref. Page`) leaking into unit, LO, or PC descriptions.
 
 Fix any errors before moving on. Warnings (empty descriptions, OCR suspicion) are acceptable if verified manually against the source PDF.
 
