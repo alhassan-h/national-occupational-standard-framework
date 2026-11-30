@@ -20,6 +20,20 @@ _ARTIFACT_PATTERNS = (
     r"//",
 )
 
+# Table headers/columns that leak into unit/LO/PC descriptions when a
+# source PDF's summary or appendix tables are not split off correctly.
+_DESCRIPTION_ARTIFACT_PATTERNS = (
+    r"Credit\s+Value",
+    r"Learning\s+Hours",
+    r"(?:Unit\s+)?Reference\s+Number",
+    r"NOS\s+Title",
+    r"Ref\.?\s*Page",
+    r"PERFORMANCE\s+CRITERIA",
+    r"NAME\s+OF\s+TOOL\s+OR\s+EQUIPMENT",
+    r"NAME\s+ORGANI[SZ]ATION",
+    r"\bS/N\b",
+)
+
 # Level
 LEVEL_PATTERN = re.compile(r"/L([1-5])(?:/|$)")
 
@@ -85,6 +99,7 @@ def validate_file(path):
     validate_performance_criteria(data, result)
     validate_duplicates(data, result)
     validate_empty_descriptions(data, result)
+    validate_description_artifacts(data, result)
     validate_empty_performance_criteria(data, result)
 
     return result
@@ -356,6 +371,16 @@ def validate_learning_outcomes(data, result, file = None):
         for unit_index, unit in enumerate(units, start=1):
 
             learning_outcomes = unit.get("learning_outcomes", [])
+
+            if "learning_outcomes" in unit and isinstance(learning_outcomes, list) and not learning_outcomes:
+                add_issue(
+                    result,
+                    severity=ERROR,
+                    rule='LearningOutcomesRule',
+                    message="Unit has no learning outcomes.",
+                    location=f"Unit {unit_index}",
+                )
+                continue
 
             numbers = []
 
@@ -632,6 +657,61 @@ def validate_empty_descriptions(data, result, file = None):
                             rule='EmptyDescriptionsRule',
                             message="Performance criterion description is empty.",
                             location=f"Unit {unit_index}, PC {pc_code}",
+                        )
+
+def _check_description_artifacts(result, text, field, location):
+        for pattern in _DESCRIPTION_ARTIFACT_PATTERNS:
+            if re.search(pattern, text, re.IGNORECASE):
+                add_issue(
+                    result,
+                    severity=ERROR,
+                    rule='DescriptionArtifactsRule',
+                    message=f"{field} appears to contain PDF table extraction artifacts.",
+                    location=location,
+                )
+                return
+
+def validate_description_artifacts(data, result, file = None):
+
+        units = data.get("units", [])
+
+        for unit_index, unit in enumerate(units, start=1):
+
+            title = unit.get("title")
+
+            if isinstance(title, str):
+                _check_description_artifacts(result, title, "Unit title", f"Unit {unit_index}")
+
+            learning_outcomes = unit.get("learning_outcomes", [])
+
+            for lo in learning_outcomes:
+
+                lo_num = lo.get("lo_num", "?")
+
+                description = lo.get("description")
+
+                if isinstance(description, str):
+                    _check_description_artifacts(
+                        result,
+                        description,
+                        "Learning outcome description",
+                        f"Unit {unit_index}, LO {lo_num}",
+                    )
+
+                performance_criteria = lo.get("performance_criteria", [])
+
+                for pc in performance_criteria:
+
+                    pc_code = pc.get("pc_code", "?")
+
+                    description = pc.get("description")
+
+                    if isinstance(description, str):
+                        _check_description_artifacts(
+                            result,
+                            description,
+                            "Performance criterion description",
+                            f"Unit {unit_index}, PC {pc_code}",
                         )
 
 def validate_empty_performance_criteria(data, result, file = None):
