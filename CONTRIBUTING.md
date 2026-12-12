@@ -85,6 +85,7 @@ These NOS have already been converted to JSON. Pick a trade **not** listed here 
 | Furniture Making and Upholstery | ✅ | ✅ | ✅ | | |
 | ICT Artificial Intelligence | | | | ✅ | |
 | ICT Back-End Web Development | | | ✅ | | |
+| ICT CCTV Installation and Maintenance | ✅ | ✅ | | | |
 | ICT Cinematography | | | ✅ | | |
 | ICT Cloud Security Engineer | | | | | ✅ |
 | ICT Computer Aided Design & Computer Aided Manufacturing | | | ✅ | | |

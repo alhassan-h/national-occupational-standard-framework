@@ -1,0 +1,648 @@
+{
+  "trade_name": "NOS ICT CCTV Installation and Maintenance",
+  "level": 2,
+  "units": [
+    {
+      "code": "ICT/CCTV/001/L2",
+      "title": "OCCUPATIONAL HEALTH AND SAFETY (CCTV INSTALLATION & MAINTENANCE)",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Understand Workplace Health and Safety Regulations",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain key occupational health and safety (OHS) legislation and regulations relevant to CCTV installation and maintenance."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Identify the roles and responsibilities of individuals and organizations in maintaining a safe work environment."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Describe the process for reporting health and safety risks and incidents."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know Workplace Hazards and Implement Control Measures",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify common hazards in CCTV installation and maintenance work environments, such as working at heights, electrical risks, and cable management."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Assess the severity and likelihood of potential hazards in specific CCTV installation and maintenance tasks, including handling tools, wiring, and outdoor installations."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Implement appropriate control measures, such as safe ladder usage, proper cable routing, electrical safety protocols, and personal protective equipment (PPE)."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Apply Emergency Procedures and First Aid in the Workplace",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Demonstrate the correct procedure for responding to workplace emergencies, such as electrical shocks, falls, or fire hazards during CCTV installation and maintenance."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Perform basic first aid techniques, including treating minor injuries, electrical burns, and using first aid equipment."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Communicate effectively with emergency services and other relevant personnel during a workplace incident"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ICT/CCTV/002/L2",
+      "title": "TEAMWORK (CCTV INSTALLATION MAINTENANCE)",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Understand the Roles and Responsibilities within a Team",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify the different roles and functions within a CCTV installation and maintenance team (e.g., team leader, technician, safety officer)."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Describe the key responsibilities and contributions of each team member during CCTV installation and maintenance."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Recognize the importance of each role in ensuring the successful completion of CCTV installation and maintenance projects."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know Positive Working Relationships within a Team",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Demonstrate techniques for effective interpersonal communication and conflict resolution in a CCTV installation and maintenance team environment."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Provide constructive feedback and actively listen to others' contributions during the installation process."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Promote inclusivity and collaboration among team members to ensure participation and engagement from all during installations and troubleshooting."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Contribute to Team Problem-Solving and Decision-Making",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Analyze problems related to CCTV installation and maintenance, such as wiring issues, camera alignment, or system setup."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Support team decision-making processes when challenges arise in installation or maintenance tasks."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Evaluate the effectiveness of team decisions regarding installation strategies and propose improvements where necessary."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ICT/CCTV/003/L2",
+      "title": "COMMUNICATION (CCTV INSTALLATION & MAINTENANCE)",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Communicate Technical Information Clearly and Accurately",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain CCTV installation and maintenance concepts, procedures, and solutions in a manner appropriate to both technical and non-technical audiences."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Apply industry-standard terminology when describing technical processes such as camera placement, wiring, and system configuration."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Adapt communication methods to suit the context, such as written reports, emails, or verbal presentations to clients or team members."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Utilize Digital Communication Tools Effectively",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Use digital tools such as email, messaging platforms, and collaboration software (e.g., Slack, Teams) during CCTV installation and maintenance projects."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Adhere to best practices for professional digital communication, including email etiquette and secure file sharing related to CCTV system documentation."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Use collaborative tools to share and receive feedback on project updates, installation plans, and troubleshooting guides."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Respond in a Professional Context",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Demonstrate active listening skills during team discussions, client meetings, or site assessments for CCTV installation and maintenance."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Respond to questions, concerns, and feedback clearly and effectively regarding installation procedures, system setup, or troubleshooting."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Summarize discussions to ensure mutual understanding among team members or clients."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ICT/CCTV/004/L2",
+      "title": "CCTV SYSTEM INSTALLATION AND CONFIGURATION",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Understand how to perform site Assessment",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify sensitive areas (e.g., entrances, parking lots) for camera coverage."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Locate blind spots by checking angles and obstructions."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Use weatherproof cameras for outdoor use."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Measure the cable length required"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Develop a plan for installation"
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Develop the bill of quantity for installation"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know how to use installation tools",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Select appropriate tools for CCTV installation and maintenance"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Install cable conduits."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Perform the cable test with a multimeter or cable tester."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Carry out cabling and terminations"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know how to configure basic settings",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Locate camera angles to avoid glare or reflections."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Identify motion detection zones in a DVR/NVR."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Identify continuous recording in a DVR/NVR"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Indicate cameras and cables for easy identification."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ICT/CCTV/005/L2",
+      "title": "NETWORKING FOR CCTV SYSTEMS",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know CCTV remote access",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Describe the software for remote access"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Install software for remote access"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Register an account with the software."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Create verification code in the software"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Understand how to install IP cameras",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Install software for IP camera"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Configure IP camera"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Carry out activation of IP camera"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Assign IP addresses manually or automatic via DHCP."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Implement a connection between cameras and router or network switch."
+            },
+            {
+              "pc_code": "2.6",
+              "description": "Implement PoE injectors to power IP cameras over Ethernet."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know cables used for IP Cameras",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Recognize different types of cables used in IP camera installations."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Differentiate between shielded and unshielded twisted pair (STP/UTP) cables."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Select appropriate tools for crimping."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Identify wires using standard colour code"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Use a cable tester to verify correct wiring and continuity."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Demonstrate how to secure CCTV networks",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Use strong passwords for NVRs."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Enable encryption (WPA2/WPA3) for wireless cameras."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Update firmware to fix security vulnerabilities."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Troubleshoot network issues",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Examine no signal errors (e.g., faulty cables, IP conflicts)."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Use ping commands to test device connectivity."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Reset device settings if configurations fail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ICT/CCTV/006/L2",
+      "title": "STORAGE MANAGEMENT FOR CCTV SYSTEMS",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Manage storage devices",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify camera resolution and pixel requirements."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Calculate the storage capacity needed for a CCTV system."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Replace hard drives in DVRs/NVRs."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Upgrade hard drives in DVRs/NVRs."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Differentiate between cloud storage and local storage, including their advantages and limitations."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Configure motion detection",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Adjust motion detection sensitivity to reduce false alarms."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Define detection zones to ignore non-critical areas."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Configure motion alerts to be sent via email or mobile notifications."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Organize video footage and Backup",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Retrieve recorded footage based on date, time, or motion events."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Export video clips to USB drives or external storage."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Delete unnecessary footage to free up storage space."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Set up automatic backups to external drives or cloud storage."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Restore lost footage from backup files."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ICT/CCTV/007/L2",
+      "title": "ADVANCED CCTV CAMERA TECHNOLOGIES",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Install wireless cameras",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Set up Wi-Fi cameras using a router, mobile apps, or web interfaces."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Install cameras strategically to minimize signal interference from walls, metal objects, and electronic devices."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Configure security settings, including encryption (WPA2/WPA3) and password protection."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Update firmware and software to ensure optimal performance and security."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Configure PTZ cameras for remote pan/tilt/zoom control.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Install PTZ cameras to allow a full range of motion without physical obstructions."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Connect the camera to the network."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Assign a unique IP address within the network's range."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Use control protocols (e.g., ONVIF, proprietary protocols) to enable remote pan, tilt, and zoom functionalities."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Configure preset positions and patrol paths for optimal surveillance coverage."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Set up fish-eye cameras for 360° coverage.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Install fisheye cameras at optimal locations to maximize 360° coverage."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Ensure the mounting surface is level to prevent image distortion."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Configure de-warping settings in the camera software or NVR to produce usable video streams."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Troubleshoot wireless systems",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Change Wi-Fi channels to less congested frequencies to reduce interference."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Identify areas with weak signal coverage in the surveillance environment."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Install Wi-Fi boosters or repeaters to improve signal strength."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Ensure cameras are within the effective range of the Wi-Fi network."
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Regularly update firmware for both cameras and networking equipment."
+            },
+            {
+              "pc_code": "4.6",
+              "description": "Perform a factory reset on affected cameras if necessary."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ICT/CCTV/008/L2",
+      "title": "MAINTENANCE AND TROUBLESHOOTING OF CCTV SYSTEMS",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Perform routine maintenance",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Clean camera lenses with microfiber cloths."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Replace faulty adapters."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Inspect IR LEDs to ensure night vision functionality."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Check network cables and connections for integrity."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Verify storage integrity and recording schedules."
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Ensure cameras are properly mounted and aligned."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Diagnose common issues",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Fix blurry footage by adjusting focus or cleaning lenses."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Verify that the power source is active and supplying the correct voltage."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Identify and resolve IP conflicts in the network."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Adjust motion detection sensitivity settings to minimize false alarms or missed events."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Restart the router, switch, or NVR to refresh network connections."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Upgrade CCTV systems",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Select cameras with advanced features such as AI analytics, thermal imaging, or 4K resolution."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Check compatibility with existing NVR/DVR systems before upgrading."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Install high-capacity surveillance-grade hard drives for local storage."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Explain how to connect CCTV systems with smart home automation platforms (e.g., alarms, motion sensors)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "trade_name": "NOS ICT CCTV Installation and Maintenance",
+  "level": 1,
+  "units": [
+    {
+      "code": "ICT/CCTV/001/L1",
+      "title": "Occupational Health and Safety (CCTV Installation & Maintenance)",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Understand Workplace Health and Safety Regulations",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain safe work practices and instructions in the work environment."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Identify safety signs and symbols."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Describe the process for reporting health and safety risks and incidents."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know Workplace Hazards and Implement Control Measures",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify common risks in the work environment, e.g., electrical safety, fall arrest systems, etc."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Assess the severity and likelihood of potential hazards in CCTV installation tasks, including handling tools, wiring, and outdoor installations."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Apply appropriate control measures, such as safe ladder usage, proper cable routing, electrical safety protocols, and the use of personal protective equipment (PPE)."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Apply Emergency Procedures and First Aid in the Workplace",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain the correct procedures for responding to workplace emergencies, such as electrical shocks, falls, or fire hazards during CCTV installation."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Perform basic first aid techniques, including treating minor injuries, electrical burns, and using first aid equipment."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Communicate effectively with emergency services and other relevant personnel during a workplace incident."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ICT/CCTV/002/L1",
+      "title": "TEAMWORK (CCTV INSTALLATION AND MAINTENANCE)",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Understand the Roles and Responsibilities within a Team",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Define the term teamwork."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Describe the key responsibilities and contributions of each team member during CCTV installation and setup."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Demonstrate effective collaboration and a positive working relationship within the team."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Foster Positive Working Relationships within a Team",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Describe techniques for effective interpersonal communication and conflict resolution in a CCTV installation team environment."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Actively listen to team members’ contributions during the installation process."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Demonstrate inclusivity and collaboration among team members to ensure participation and engagement from all during installations and troubleshooting."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Contribute to Team Problem-Solving and Decision-Making",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify common problems related to CCTV installation, such as wiring issues, camera alignment, or system setup."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Support the team in decision-making processes when challenges arise in installation or maintenance tasks."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Evaluate the effectiveness of team decisions regarding installation strategies and propose improvements where necessary."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ICT/CCTV/003/L1",
+      "title": "COMMUNICATION (CCTV INSTALLATION & MAINTENANCE)",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Communicate Technical Information Clearly and Accurately",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain the term communication."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Identify various means of communication, such as signs, symbols, and charts."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Use appropriate communication methods based on the context, such as written reports, emails, or verbal presentations to clients or team members."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Utilize Digital Communication Tools Effectively",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Use digital communication tools such as email, messaging platforms, and collaboration software (e.g., Slack, Teams) during CCTV installation projects."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Explain best practices for professional digital communication, including appropriate use of media and email etiquette."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Use collaborative tools to share and receive feedback on project updates, installation plans, and troubleshooting guides."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Respond Appropriately in a Professional Context",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Demonstrate active listening skills during team discussions, client meetings, or site assessments for CCTV installation."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Respond to questions, concerns, and feedback clearly and effectively regarding installation procedures, system setup, or troubleshooting."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Respond clearly and effectively to questions, concerns, and feedback related to installation procedures, system setup, or troubleshooting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ICT/CCTV/004/L1",
+      "title": "CCTV COMPONENTS AND TERMINOLOGIES",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "UNDERSTANDING CCTV CAMERA",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Discuss CCTV systems."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "State the importance of CCTV in security."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Explain the basic principles of CCTV."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Identify different applications of CCTV"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "UNDERSTAND TYPES OF CCTV CAMERA",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify analog camera and its parts"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Recognize the IP camera and its parts."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Identify wireless camera and its parts"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Describe the use of a Pan Tilt Zoom (PTZ) camera."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Explain how infrared (IR) technology enhances low-light visibility."
+            },
+            {
+              "pc_code": "2.6",
+              "description": "Explain how the Color-Vu camera provides better night vision."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "KNOW CCTV HARDWARE",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain the parts of a DVR (Digital Video Recorder)."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Explain the parts of the NVR (Network Video Recorder)."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Identify the use of a network switch in CCTV."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Identify installation accessories such as BNC connectors, video baluns, and power adapters."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Identify a central power switch."
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Identify Power Over Ethernet (PoE) cameras."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "OPERATE BASIC CCTV SYSTEMS",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Connect a CCTV system to a DVR/NVR."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Install a hard drive safely in a DVR/NVR."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Explain how to activate a DVR/NVR"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Describe the process of video playback"
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Explain how to export video footage."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "KNOW TERMINOLOGY USED TO DESCRIBE CCTV CAMERAS",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Identify common terminologies used in CCTV systems."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Explain key terminologies related to CCTV systems."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Apply CCTV terminologies correctly in practical scenarios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ICT/CCTV/005/L1",
+      "title": "CCTV INSTALLATION FUNDAMENTALS",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "KNOW INSTALLATION TOOLS",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify essential tools used for CCTV installation."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Explain how to test cable continuity using a multimeter."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Demonstrate the use of a measuring tape to determine cable run distances."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Load 2: USE INSTALLATION ACCESSORIES",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify various installation accessories used in CCTV setup."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Demonstrate the correct use of installation accessories."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Connect a BNC connector to a coaxial cable."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Connect a video balun to a twisted-pair cable (Cat-6)."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Distinguish between a power adapter and a central power supply."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "UNDERSTAND APPLICATION SOFTWARES USE IN CCTV",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify software used to activate IP (Internet Protocol) cameras."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Explain the process of activating an IP camera."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Demonstrate how to download and install application software for wireless IP cameras."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ICT/CCTV/006/L1",
+      "title": "CCTV NETWORKING FUNDAMENTALS",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "UNDERSTAND NETWORK BASICS",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify IP addresses assigned to CCTV cameras."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Explain the role of Power over Ethernet (PoE) in CCTV systems."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Recognize the function of a router in a CCTV network setup"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Connect CCTV cameras to a router or network switch."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "KNOW COMMON NETWORK ISSUES",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify common causes of “no signal” errors (e.g., loose cables, incorrect IP configuration)."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Describe the purpose of ping commands for testing network connectivity."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Explain how a factory reset can resolve configuration failures."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "UNDERSTAND NETWORK SECURITY FEATURES",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify the importance of strong passwords for securing CCTV cameras and NVRs.."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Recognize encryption options (e.g., WPA2, WPA3) for securing wireless CCTV cameras."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Perform firmware updates to enhance network security."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ICT/CCTV/007/L1",
+      "title": "STORAGE MANAGEMENT",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "UNDERSTAND STORAGE BASICS",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify factors affecting storage needs (e.g., resolution, retention period, and frame rate)."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Recognize different types of storage devices (e.g., HDDs, SD cards)."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Distinguish between cloud storage and local storage."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "UNDERSTAND BACKUP PROCESSES",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Describe how automatic backups protect CCTV footage."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Explain the importance of restoring lost data from backups."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Recognize the benefits of cloud backup for video storage."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "KNOW HOW TO NAVIGATE VIDEO FOOTAGE",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Use playback modes to locate recordings by date and time."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Export video clips to external storage devices (e.g., USB drives) following standard procedures."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Initialize an HDD for video storage in a DVR/NVR system."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
