@@ -1,0 +1,1272 @@
+{
+  "trade_name": "NOS LPG",
+  "level": 4,
+  "units": [
+    {
+      "code": "NADDC/LPG/001/L4",
+      "title": "Communication Process in an Automotive Workplace Environment",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know non-complex communication system in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Define communication"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Explain work place communication: • Internal • External • Vertical • Horizontal"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Discuss tools of communication in a workplace environment"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Use a simple verbal means to pass on necessary information."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Use non-verbal means to pass on necessary information e.g. body language"
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Identify symbols and signs appropriately."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know sources of information in automotive environment",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify sources of information in a workplace environment."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Relate appropriately with the sources of information: • Posters • Signage • Displays • Noticeboards • Memoranda etc."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Use the various information flow systems in a workplace environment."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Use information sources to address challenges in a workplace environment."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Communicate findings in accordance to procedure in a workplace environment."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Communicate effectively in a workplace environment",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify the various methods of communication in the workplace environment."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Communicate effectively in a workplace environment to the right personnel using various methods of communications."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Observe information effectively using symbols, signs and codes."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Observe instructions in line with ethics of the work environment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/LPG/002/L4",
+      "title": "Teamwork in Automotive Workplace Environment",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know positive working relationship with colleagues",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Define teamwork"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Explain the values of teamwork in an automotive workplace environment"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify the need for developing positive relationship with colleagues"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Recognize the importance of relating with other people in a way that makes them feel valued and respected."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Explain how to assist team members when performing tasks."
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Report to the appropriate personnel when requesting for assistance falls outside area of responsibility."
+            },
+            {
+              "pc_code": "1.7",
+              "description": "Report issues to higher authority about own work that might affects others"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know responsibilities within the team",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Recognize own role and responsibilities within the team."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "• Perform individual tasks in line with the team rules and regulations."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "• Participate effectively in teamwork."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Communicate information to colleagues about own work that might affect others."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know organizational policy",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain organizational code of conduct"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use organizational code of practice."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Work in line with organizational standard and structure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/LPG/003/L4",
+      "title": "Health, Safety and Environment in Automotive Industry",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know personal health, safety and environmental protection in Automotive Industry",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Define health, safety and environment in Automotive Industry"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "State the importance of health, safety and environment in Automotive Industry"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Explain health and safety guidelines as it relate to own job scope"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "State general rules on hygiene that must be followed"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Use Personal Protection Equipment (PPE) such as: • Head protection, • Foot protection, • Hand and body protection • Eyes and ears protection • Respiratory protection."
+            },
+            {
+              "pc_code": "1.6",
+              "description": "State the importance of maintaining good personal hygiene in and out of workplace environment"
+            },
+            {
+              "pc_code": "1.7",
+              "description": "Describe how to carry out First Aid in dealing with: • Allergies • Cuts, • Bruises, • Wounds • Dislocations • Foreign particles in eyes, etc."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know personal health and hygiene regulations and guidelines",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Demonstrate the appropriate use of Personal Protective Equipment (PPE)"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Explain work safety procedures in line with HSE regulations and guidelines"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Explain how workplace injuries should be treated by certified first-aid technicians or personnel."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Explain the procedure for reporting illness and infection to the appropriate authority"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know hygienic, safe, and secure workplace .",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "State the importance of working in a healthy, safe and hygienic workplace"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Explain procedures for reporting accident or near accident (s) using the prescribed method/format in the workplace environment"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Explain the procedures of reporting any unsafe acts and or conditions (s) using the prescribed method/ format in the workplace environment"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Explain procedure for assisting other workers to observe health, hygiene and safety procedure during work"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Practice emergency procedures during work: • Muster point assembly • Evacuation of personnel • Fire drill • Use of fire extinguishers • Communication-Vertical, Horizontal, Internal and External • Resuscitation process"
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Explain organizational security procedures"
+            },
+            {
+              "pc_code": "3.7",
+              "description": "Explain disposal methods of waste and pollution control with organic and inorganic substances."
+            },
+            {
+              "pc_code": "3.8",
+              "description": "Explain how to assist others to observe sound and noise control and protection methods."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Know preventive measures against hazards in the work place",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Explain hazards in the workplace environment"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Identify types of hazard or potential hazards and deals with these correctly"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Describe the types of hazards in workplace that may occur and how to deal with them"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Explain hazards that can be dealt with personally and those that should be reported to someone else"
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Explain how to warn other people about hazards and why this is important"
+            },
+            {
+              "pc_code": "4.6",
+              "description": "Explain why any accident and near accident should be reported and who they should be reported to"
+            },
+            {
+              "pc_code": "4.7",
+              "description": "Demonstrate safe lifting and handling techniques that should be followed."
+            },
+            {
+              "pc_code": "4.8",
+              "description": "Demonstrate other ways of working safely that are relevant to own position and why they are important."
+            },
+            {
+              "pc_code": "4.9",
+              "description": "State the possible causes of fire in the workplace"
+            },
+            {
+              "pc_code": "4.10",
+              "description": "Describe how to prevent fire in the workplace"
+            },
+            {
+              "pc_code": "4.11",
+              "description": "State where to find the alarms and how to set them off"
+            },
+            {
+              "pc_code": "4.12",
+              "description": "State why a fire should never be approached unless it is safe to do so"
+            },
+            {
+              "pc_code": "4.13",
+              "description": "State the importance of observing the fire safety regulations and laws"
+            },
+            {
+              "pc_code": "4.14",
+              "description": "Describe the organizational security procedures addressing access by unauthorized person(s)."
+            },
+            {
+              "pc_code": "4.15",
+              "description": "Explain the importance of reporting all usual or non-routine incidents to the appropriate authority."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/LPG/004/L4",
+      "title": "Computer Skills in Automotive Industry",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know computer systems classification and operation",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Define computer"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Explain the configuration of a computer system: • Usage, • Type • Size"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Explain various computer components and systems"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Identify the characteristics and benefits of computers in automotive workshop."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Operate the keyboard using: • Function keys, • Alphanumeric keys, • Numeric keys • Control keys."
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Differentiate between analogue, digital and hybrid computers."
+            },
+            {
+              "pc_code": "1.7",
+              "description": "Identify the various types of microcomputers."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know computer hardware and software elements",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Explain the functions of various hardware components of the computer."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Explain the functions of various software components of the computer."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Differentiate between operating system and application software."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Select application software for a particular operation."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know the use of computers in modern automobile workshops",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain the roles of computer in modern motor vehicles."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Explain the various applications of computers in automobile workshop."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Carry out a given assignment in a vehicle using the computer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/LPG/005/L4",
+      "title": "Customer Relations in an Automotive Workshop Service",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Establish contact with customers",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Accommodate customer in safe, non-active and comfortable place"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Engage the customer on the complaints of the vehicle"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Perform the following activities: • Capture the pictorials of the vehicle • Vehicle sign-in form • Vehicle checklist after sign-in"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Document customers’ needs assessment as necessary"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Discuss vehicle status with customer"
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Document vehicle status for both parties to sign out"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Determine customers’ needs",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Confirm that recording systems are complete, accurate, in the required format (electronic/ manual) and signed by the customer where necessary"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Discuss with the customer the parts that can be installed on the vehicle"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Agree with the customer the parts that can be installed on the vehicle"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Inspect: • Under-hood modifications (Photo-Document), • Trunk or bed mounted auxiliary • Equipment (Photo-Document), • Electrical and emission system"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Record: • Under-hood modifications (Photo-Document), • Trunk or bed mounted auxiliary equipment (Photo-Document), • Electrical and emission system"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Perform customer service activities",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Discuss the following with the customer before accepting the vehicle: • The physical inventory of the car • The extent and nature of the work undertaken • The terms and conditions of acceptance • The timeline"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Record the following with the customer before accepting the vehicle: • The physical inventory of the car • The extent and nature of the work undertaken • The terms and conditions of acceptance • The timeline"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Discuss with customers on the following: • Options available for vehicle inspection, repair/parts replacement • Potential course of action • The consequences of the action • The estimated cost"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Discuss safety measures with customers when handing over completed vehicle."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Know customers’ follow-up service",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Seek further customer approval where the scope of agreement is likely to be exceeded"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Describe how to get feedback from customers"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Carry out customer satisfaction survey"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Analyze customer feedback"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/LPG/006/L4",
+      "title": "Workshop Organization and Management",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know management principles",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Define management"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Discuss the principles of management: • Leadership • Personnel • Inventory • Accounting • Time • Workplace management etc."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Apply management principles in a workplace environment"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Explain legal-duties and responsibilities"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Identify ethical and professional standard while in supervisory roles"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know health, safety and environmental requirements",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Explain health, safety and environmental principles"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Identify common hazards in work environment"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Demonstrate use of Personnel Protective Equipment (PPE)"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Explain emergency procedures: • First Aid • Fire • Muster Point etc."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Interpret workshop signs, symbols and displays"
+            },
+            {
+              "pc_code": "2.6",
+              "description": "Explain ergonomic requirements in workplace settings: • Lighting • Sound • Posture techniques etc."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know workshop planning and organization",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Sketch and label a functional workshop organogram"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "List all the tools, equipment and machineries in a standard workshop"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Arrange tools, equipment and machineries properly in a standard workshop"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Explain how to optimize available space"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Determine sources of supply of spares, consumables etc."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Know workshop records",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Justify reasons for keeping job records"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Explain the use of appropriate software for automobile workshop administration"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Differentiate various job records used in the workshop: • Job cards/Digital records • Workshop reception forms • Requisition forms • Purchase order forms • Stock/ bin cards, • Workshop delivery forms, etc."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Prepare various job related records used in the workshop."
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Demonstrate safe record keeping."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Know workshop financial records",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Explain reasons for keeping financial records relevant to automobile workshop activities"
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Differentiate between various financial records used in workshop: • Work bills. • Invoices • Receipts"
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Prepare various financial records used in workshop."
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Demonstrate safe keeping of financial records relevant to automobile workshop activities"
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Know procurement principles",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Discuss reasons for procurement in a workplace organization"
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Take an inventory of tools, equipment, machineries and consumables."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Explain various storage techniques used in a workshop."
+            },
+            {
+              "pc_code": "6.4",
+              "description": "Describe the procedures for procuring tools, equipment, machineries and consumables i.e.: • Manuals and reference materials • Requests and approvals • Order placements • Reception of goods and Items • Payments procedures • Storage • Use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/LPG/007/L4",
+      "title": "Final Inspection on Auto-gas (LPG) Vehicles",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Conduct final inspection on Auto-gas (LPG) vehicles",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Discuss the need for final inspection"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Discuss the need for final inspection"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Explain the elements of final inspection: • Quality control check list • Test driving etc."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Differentiate between maintenance, post-check and final inspection"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Interpret final inspection checklist",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Discuss the importance of parameters on final inspection checklist"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Interpret the parameters on the final inspection checklist in accordance with manufacturer’s specifications."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Demonstrate final inspection operations"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Application of procedural inspection checklist on Auto-gas (LPG) vehicles.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Perform final inspection using checklist on: • Gas tank, • Filling inlets • Associated components"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Perform final inspection on mechanical components using checklist"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Perform final inspection on electronics and electrical components using checklist"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Report findings of final inspection to the appropriate authority (s)"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Know essential elements of documentation",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Explain the goals of documentation"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Explain the advantages of effective documentation"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Explain the risks of poor documentation"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Describe methods to mitigate poor documentation"
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Use manual record systems",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Explain the use of manual record systems"
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Demonstrate the use of manual record systems"
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Maintain manual record system"
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Use electronic records systems",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Explain the use of electronic record systems"
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Demonstrate the use of electronic record systems"
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Maintain electronic record system."
+            },
+            {
+              "pc_code": "6.4",
+              "description": "List different types of electronic records"
+            },
+            {
+              "pc_code": "6.5",
+              "description": "Demonstrate the ability to access, use and navigate the different types of electronic records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/LPG/008/L4",
+      "title": "Auto-gas (LPG) Vehicle Servicing",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know servicing of Auto-gas (LPG) vehicles",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Discuss the term servicing of Auto-gas (LPG) vehicles"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Discuss the types of services carried out on Auto-gas (LPG) vehicles"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Select tools and equipment used for servicing of LPG -powered vehicles."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Select materials/consumables used for servicing of LPG -powered vehicles."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Explain the application of the various tools and equipment use for servicing LPG-powered vehicle"
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Discuss the servicing procedures for LPG-powered vehicle"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Perform servicing checks on Auto-gas (LPG) vehicle",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Demonstrate safe practices in carrying out servicing procedures"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Identify the different components requiring servicing in Auto-gas (LPG) vehicles: • Auto-gas (LPG) tanks, • Gas filters, • Connectors, • Wiring harness, • Multivalve • Hoses/pipes, • Gauge • Reducers, • Nozzles, etc."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Select the tools for servicing of Auto-gas (LPG) vehicles in-line with manufacturer’s specifications."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Carry out servicing activities on the components listed in 2.2 above with manufacturer specifications"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Perform fine-tuning on the reducer in accordance with specifications"
+            },
+            {
+              "pc_code": "2.6",
+              "description": "Interpret customers feedback/ carryout root cause analysis of repetitive complaints"
+            },
+            {
+              "pc_code": "2.7",
+              "description": "Check for leakages"
+            },
+            {
+              "pc_code": "2.8",
+              "description": "Report servicing activities and submit to the appropriate authority"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know procedures for functionality and durability test",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Carry out post-checks on the serviced components"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Carry out durability checks"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Carry out diagnosis to identify any faults recorded."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Carry out quality control check"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Carry out quality assessment check"
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Document servicing data manually/ electronically."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Know Auto-gas (LPG) vehicle fuel (PMS) tanks decommissioning",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Discuss the importance of decommissioning and disposal of fuel (PMS) tank and system i.e.: • Fuel pumps • Filter • Nozzles • Hoses • Pipes etc."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Identify the types of tank: • Steel • Fiber • Composite etc."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Describe safe removal and disposal of decommissioned materials within the workplace"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Outline how to safely discharge an Auto-gas (LPG) cylinder"
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Decommission a tank that has a malfunctioning valve"
+            },
+            {
+              "pc_code": "4.6",
+              "description": "Decommission a tank and dispose it properly"
+            },
+            {
+              "pc_code": "4.7",
+              "description": "Perform final inspection checks on the decommissioned vehicle"
+            },
+            {
+              "pc_code": "4.8",
+              "description": "Perform housekeeping operations"
+            },
+            {
+              "pc_code": "4.9",
+              "description": "Record decommissioning activities and report appropriately"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/LPG/009/L4",
+      "title": "Motor Vehicle Electrical Unit and Component Faults Rectification",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know motor vehicle electrical/ electronic units, components and their operations",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain motor vehicle electrical/electronic units and components."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Differentiate between electrical/ electronic units and components’"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Inspect various electrical/ electronic units and components"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Explain the operations of each of the units and components"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know diagnostic equipment and tools",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Demonstrate the use of appropriate diagnostic techniques, tools and aids to diagnose faults"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Operate motor vehicle diagnostic equipment, tools and equipment appropriately"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Store diagnostic tools and equipment safely in line with manufacturer’s specification."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Update diagnostic tools/ equipment as at when due and in line with manufacturer’s specification."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know safe working practices in motor vehicle electrical/ electronic units and components",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify health, safety and other relevant regulations and guidelines"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Store the diagnostic equipment and tools safely"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Demonstrate how to prevent damage to other motor vehicle systems, components and units while working on the vehicle."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Know rectification of motor vehicle electrical/ electronic systems faults",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Troubleshoot the most likely cause (s) of the faults in the units and components"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Locate faults using appropriate diagnostic techniques, tools, equipment and aids to locate faults"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Retrieve fault codes in an electronic system."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Interpret fault codes in an electronic system."
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Print diagnostic results"
+            },
+            {
+              "pc_code": "4.6",
+              "description": "Rectify the faults using appropriate methods and techniques"
+            },
+            {
+              "pc_code": "4.7",
+              "description": "Erase fault codes in an electronic system."
+            },
+            {
+              "pc_code": "4.8",
+              "description": "Interpret electrical wiring diagrams"
+            },
+            {
+              "pc_code": "4.9",
+              "description": "Store diagnostic tools and equipment safely."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/LPG/010/L4",
+      "title": "Engine Reconditioning",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know general engine decoupling procedure",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain engine reconditioning"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Explain factors responsible for the need to recondition an engine"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Describe good workshop practices applicable to engine decoupling procedure."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Identify tools and equipment used for engine decoupling"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Demonstrate the procedures for removing the following: • Auxiliaries, • Attachments • External mechanical parts, prior to engine decoupling."
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Decouple the engine from its sub-assemblies using appropriate tools"
+            },
+            {
+              "pc_code": "1.7",
+              "description": "Lift the engine from the sub-assemblies using appropriate tools and equipment"
+            },
+            {
+              "pc_code": "1.8",
+              "description": "Place the engine on the work bench and inspect"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know procedures for dismantling engine.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "State the procedure of dismantling an engine"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "State the procedure of placement of the dismantled components of the engine on the work bench"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Access the correct information, tools and equipment for dismantling an engine."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Dismantle engine components in sequence"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Work with bolts, nuts and fasteners"
+            },
+            {
+              "pc_code": "2.6",
+              "description": "Arrange dismantled engine components appropriately"
+            },
+            {
+              "pc_code": "2.7",
+              "description": "Clean dismantled engine components and compartment appropriately"
+            },
+            {
+              "pc_code": "2.8",
+              "description": "Inspect the components for wear, tear, fault and damage"
+            },
+            {
+              "pc_code": "2.9",
+              "description": "Identify damaged components"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know procedures for reconditioning engine and sub-assemblies",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Access the information tools and equipment for reconditioning an engine subassembly and associated components."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Replace worn out and damaged components"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Repair worn out and faulty components where possible"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Assemble components of an engine sub-assembly"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Rebuild or recondition component parts"
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Test components."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Know procedures for reassembling engine and subassemblies",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Lay out components in assembling order"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Assemble components in sequence"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Tighten torque of engine bolts, nuts and fasteners"
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Know general engine coupling procedure",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Describe good workshop practices applicable to engine coupling procedure."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Identify tools and equipment used for engine coupling"
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Install engine auxiliaries,"
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Install engine attachments"
+            },
+            {
+              "pc_code": "5.5",
+              "description": "Install the external mechanical parts, prior to engine decoupling"
+            },
+            {
+              "pc_code": "5.6",
+              "description": "Couple the engine with sub-assemblies"
+            },
+            {
+              "pc_code": "5.7",
+              "description": "Install the engine to its compartment"
+            },
+            {
+              "pc_code": "5.8",
+              "description": "Tighten the surrounding bolts, nuts and fasteners"
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Know engine reconditioning post repair operations",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Access information, tools, and equipment for checking engine post repair operations."
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Monitor the fluid levels prior to starting: • Brake fluid • Transmission fluid • Engine oil • Radiator water/coolant etc."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Check operation of gauges and warning devices prior to starting in line with manufacture’s requirement."
+            },
+            {
+              "pc_code": "6.4",
+              "description": "Check for leaks and abnormal noises."
+            },
+            {
+              "pc_code": "6.5",
+              "description": "Check gas and oil level prior to starting the engine"
+            },
+            {
+              "pc_code": "6.6",
+              "description": "Perform final inspection tests (which include test driving) in line with manufacturer’s specifications."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
