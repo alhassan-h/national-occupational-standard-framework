@@ -18,7 +18,10 @@ def parse_pdf_to_json(pdf_path, trade_name=None):
     # entirely -- its LOs/PCs then bleed into whichever unit preceded it.
     # Tolerate a single embedded space per segment; the code is stripped
     # of spaces before use.
-    unit_code_pattern = re.compile(r"(?:Unit\s+)?[Rr]eference(?:\s+[Nn]umber)?:?\s*([A-Z0-9/]+(?:\s+[A-Z0-9/]*[0-9/][A-Z0-9/]*)*)", re.IGNORECASE)
+    # A space right after a slash is also tolerated even when the next token
+    # has no digit ("NADDC/ LPG /006/L1"), otherwise the capture stops at
+    # "NADDC/" and the unit is dropped.
+    unit_code_pattern = re.compile(r"(?:Unit\s+)?[Rr]eference(?:\s+[Nn]umber)?:?\s*([A-Z0-9/]+(?:(?<=/)\s+[A-Z0-9/]+|\s+[A-Z0-9/]*[0-9/][A-Z0-9/]*)*)", re.IGNORECASE)
     alt_code_pattern = re.compile(r"(?:Qualification|Level)\s+[Rr]eference\s*[Nn]umber:?\s*([A-Z0-9/]+)", re.IGNORECASE)
     unit_title_pattern = re.compile(r"Unit Title\s*[:-]\s*(.*)", re.IGNORECASE)
     lo_pattern = re.compile(r"(?:Learning\s*Outcome|LO)\.?\s*[:\s]*(\d+)\b", re.IGNORECASE)
