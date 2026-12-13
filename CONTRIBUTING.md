@@ -118,6 +118,7 @@ These NOS have already been converted to JSON. Pick a trade **not** listed here 
 | ICT UI UX Design | | | ✅ | | |
 | ICT Video Production and Editing | | | ✅ | | |
 | ICT Web Development | | ✅ | ✅ | ✅ | |
+| Landscaping | ✅ | ✅ | | | |
 | Leather Works | ✅ | ✅ | ✅ | | |
 | Legume Crop Production | ✅ | ✅ | | | |
 | LPG | ✅ | ✅ | ✅ | ✅ | |
